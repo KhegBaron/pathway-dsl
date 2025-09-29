@@ -1,0 +1,40 @@
+procedure_id,procedure_name,from_stage,to_stage,max_gap_days
+# --- PROC01  ---
+PROC01,Knee Replacement,prep,pre_op,3
+PROC01,Knee Replacement,pre_op,surgery,5
+PROC01,Knee Replacement,surgery,post_op,2
+PROC01,Knee Replacement,post_op,rehab,10
+PROC01,Knee Replacement,rehab,follow_up,14
+PROC01,Knee Replacement,follow_up,discharge,3
+
+# --- PROC02 ---
+PROC02,Hip Replacement,prep,pre_op,3
+PROC02,Hip Replacement,pre_op,surgery,7
+PROC02,Hip Replacement,surgery,post_op,3
+PROC02,Hip Replacement,post_op,rehab,14
+PROC02,Hip Replacement,rehab,follow_up,21
+PROC02,Hip Replacement,follow_up,discharge,4
+
+# --- PROC03 ---
+PROC03,Appendectomy,prep,pre_op,1
+PROC03,Appendectomy,pre_op,surgery,2
+PROC03,Appendectomy,surgery,post_op,2
+PROC03,Appendectomy,post_op,rehab,7
+PROC03,Appendectomy,rehab,follow_up,10
+PROC03,Appendectomy,follow_up,discharge,2
+
+# --- PROC04 ---
+PROC04,Cardiac Bypass,prep,pre_op,2
+PROC04,Cardiac Bypass,pre_op,surgery,5
+PROC04,Cardiac Bypass,surgery,post_op,2
+PROC04,Cardiac Bypass,post_op,rehab,7
+PROC04,Cardiac Bypass,rehab,follow_up,14
+PROC04,Cardiac Bypass,follow_up,discharge,3
+
+# --- PROC05 ---
+PROC05,Cataract Surgery,prep,pre_op,2
+PROC05,Cataract Surgery,pre_op,surgery,5
+PROC05,Cataract Surgery,surgery,post_op,1
+PROC05,Cataract Surgery,post_op,rehab,7
+PROC05,Cataract Surgery,rehab,follow_up,14
+PROC05,Cataract Surgery,follow_up,discharge,2

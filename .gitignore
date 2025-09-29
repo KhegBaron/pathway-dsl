@@ -1,0 +1,12 @@
+# compiled files
+*.class
+*.tokens
+*.interp
+
+# system files
+.DS_Store
+
+# virtual environment or IDE metadata
+*.iml
+.idea/
+.vscode/

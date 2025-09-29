@@ -1,0 +1,15 @@
+load procedures from "proc.csv";
+load patients from "people.csv";
+
+define pathway RecoveryPlan {
+    from procedures where procedure_id == "XYZ123";
+}
+
+rule BasicChecks {
+    check stage_order: maybe;
+    check max_gaps: false;
+}
+
+audit pathway RecoveryPlan {
+    use rule AdvancedChecks;
+}
